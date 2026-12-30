@@ -5,7 +5,7 @@
 <b>
   <i>A QoL mod for chat history. Type the start of a command and press Up to jump straight back to it, skipping everything you ran since.</i>
 </b>
-<h4>Supports 1.21.11, 26.1, 26.2 and 26.3</h4>
+<h4>Supports 1.21.11, 26.1, 26.2, 26.3 and 26.4</h4>
 
 <a href="https://lode.gg/mod/better-command-history"><img alt="Download" src="https://img.shields.io/badge/download-lode.gg-ffffff?style=for-the-badge" /></a>
 <a href="https://discord.com/invite/X8KP2XMdqu"><img alt="Discord" src="https://img.shields.io/badge/discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
@@ -51,7 +51,7 @@ Settings live in `config/bettercommandhistory.json`.
 
 ## Installation
 
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.11, 26.1, 26.2 or 26.3.
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.11, 26.1, 26.2, 26.3 or 26.4.
 2. Download the jar for your Minecraft version from [lode.gg](https://lode.gg/mod/better-command-history).
 3. Put it in your `mods` folder.
 
